@@ -3,7 +3,7 @@ Frontend Developer
 
 Email Me 👉 ✉️ **neupaneanish82@gmail.com** 😊😊 
 
-- 🌱 **I’m currently learning:** Node.js
+- 🌱 **I’m currently learning:** Data Science
 - 📫 **How to reach me:** neupaneanish82@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
